@@ -1,0 +1,13 @@
+/classes/
+/classes*.dex
+/code.jar
+/*.apk
+!/Desk-10.0.apk
+*.idsig
+*.log
+*.jks
+*.keystore
+*.pem
+*.key
+local.properties
+.idea/
